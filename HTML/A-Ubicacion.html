@@ -7,15 +7,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO principal -->
-    <title>Ubicación y horarios | Batidos Antioqueños MD en Santa Fe</title>
+    <title>Ubicación y horarios | Batidos Antioqueños MD en Santa Fe de Antioquia</title>
 
     <meta name="description" content="Visita Batidos Antioqueños MD en Santa Fe de Antioquia. Encuentra nuestra dirección, horarios y mapa para disfrutar batidos, jugos, waffles, sodas, micheladas y copas de helado.">
 
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="Batidos Antioqueños MD">
     <meta name="theme-color" content="#f25ee8">
 
-    <link rel="canonical" href="https://batidos-md.vercel.app/HTML/A-Ubicasion.html">
+    <link rel="canonical" href="https://batidos-md.vercel.app/HTML/A-Ubicacion.html">
 
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="../IMAGENES/Logos/0Logo principal.jpg">
@@ -29,15 +29,15 @@
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_CO">
     <meta property="og:site_name" content="Batidos Antioqueños MD">
-    <meta property="og:title" content="Dónde estamos | Batidos Antioqueños MD">
+    <meta property="og:title" content="Ubicación y horarios | Batidos Antioqueños MD">
     <meta property="og:description" content="Encuentra Batidos Antioqueños MD en Santa Fe de Antioquia. Consulta nuestra dirección, horarios y ubicación para visitarnos.">
     <meta property="og:image" content="https://batidos-md.vercel.app/IMAGENES/Carta%201.png">
     <meta property="og:image:alt" content="Productos de Batidos Antioqueños MD">
-    <meta property="og:url" content="https://batidos-md.vercel.app/HTML/A-Ubicasion.html">
+    <meta property="og:url" content="https://batidos-md.vercel.app/HTML/A-Ubicacion.html">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ubicación | Batidos Antioqueños MD">
+    <meta name="twitter:title" content="Ubicación y horarios | Batidos Antioqueños MD">
     <meta name="twitter:description" content="Visítanos en Santa Fe de Antioquia. Consulta nuestra dirección y horarios de atención.">
     <meta name="twitter:image" content="https://batidos-md.vercel.app/IMAGENES/Carta%201.png">
 
@@ -73,6 +73,12 @@
             "addressRegion": "Antioquia",
             "addressCountry": "CO"
         },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 6.562228,
+            "longitude": -75.836442
+        },
+        "hasMap": "https://www.google.com/maps/dir/?api=1&destination=Batidos+Antioque%C3%B1os+MD%2C+Santa+Fe+de+Antioquia",
         "areaServed": {
             "@type": "City",
             "name": "Santa Fe de Antioquia"
@@ -101,6 +107,28 @@
     }
     </script>
 
+    <!-- Migas de pan -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Inicio",
+                "item": "https://batidos-md.vercel.app/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Ubicación y horarios",
+                "item": "https://batidos-md.vercel.app/HTML/A-Ubicacion.html"
+            }
+        ]
+    }
+    </script>
+
 </head>
 
 <body>
@@ -123,7 +151,7 @@
             <span></span><span></span><span></span>
         </button>
 
-        <a href="../index.html" aria-label="Ir al inicio">
+        <a href="../index.html" aria-label="Ir al inicio de Batidos Antioqueños MD">
             <img
                 src="../IMAGENES/Logos/0Logo (sin fondo).png"
                 width="150"
@@ -131,7 +159,6 @@
                 alt="Logo de Batidos Antioqueños MD">
         </a>
 
-        <!-- Antes era <h1>: el h1 de la página ahora es "¿Dónde estamos ubicados?" -->
         <p class="h1">BATIDOS ANTIOQUEÑOS MD</p>
 
         <nav class="CENTRAR" id="navMenu" aria-label="Navegación principal">
@@ -140,8 +167,9 @@
 
             <a href="A-Nosotros.html">NOSOTROS</a>
 
-            <a href="A-Ubicasion.html" aria-current="page">UBICACIÓN</a>
-            <a href="../HTML/blog-batidos-para-el-calor.html">BLOG</a>
+            <a href="A-Ubicacion.html" aria-current="page">UBICACIÓN</a>
+
+            <a href="blog-batidos-para-el-calor.html">BLOG</a>
 
         </nav>
 
@@ -292,6 +320,16 @@
                 nuestra propuesta y disfrutar de nuestros productos.
             </p>
 
+            <br>
+
+            <!-- Enlaces internos con texto descriptivo -->
+            <p>
+                Si quieres saber más sobre nosotros, visita la página
+                <a href="A-Nosotros.html">quiénes somos</a>. Y si buscas ideas
+                para refrescarte, lee nuestro blog sobre
+                <a href="blog-batidos-para-el-calor.html">batidos para el calor</a>.
+            </p>
+
             <br><br>
 
             <h2>Contáctanos</h2>
@@ -421,7 +459,6 @@
 
     <!-- Vercel Analytics -->
     <script defer src="/_vercel/insights/script.js"></script>
-
 
 </body>
 
