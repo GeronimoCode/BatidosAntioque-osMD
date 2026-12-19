@@ -358,109 +358,77 @@
     </main>
 
     <!-- PIE DE PÁGINA -->
-    <footer>
+   <!-- PIE DE PÁGINA (versión para index.html)
+     En las páginas dentro de /HTML cambia "./IMAGENES" por "../IMAGENES" -->
+<footer class="footer">
 
-        <p>
-            &copy; 2026 BATIDOS ANTIOQUEÑOS MD.
-            Todos los derechos reservados.
-        </p>
+    <div class="footer__grid">
 
-        <br>
-
-        <p>
-
-            Teléfono:
-            <a href="tel:+573194845289">+57 319 484 5289</a>
-
-            |
-
-            Contacto:
-            <a href="mailto:batidosantioquenosmd@gmail.com">
-                batidosantioquenosmd@gmail.com
-            </a>
-
-        </p>
-
-        <br>
-
-        <div class="redes-sociales">
-
-            <div class="i">
-
-                <a href="https://wa.me/573194845289"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    <img src="../IMAGENES/RedesSociales/icons8-whatsapp-50.png"
-                         width="35"
-                         height="35"
-                         loading="lazy"
-                         alt="">
-
-                    WhatsApp
-
-                </a>
-
-            </div>
-
-            <div class="i">
-
-                <a class="facebook"
-                   href="https://www.facebook.com/profile.php?id=61558666632452"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    <img src="../IMAGENES/RedesSociales/facebook.png"
-                         width="35"
-                         height="35"
-                         loading="lazy"
-                         alt="">
-
-                    Facebook
-
-                </a>
-
-            </div>
-
-            <div class="i">
-
-                <a href="https://www.instagram.com/batidos_md/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    <img src="../IMAGENES/RedesSociales/instagram.png"
-                         width="35"
-                         height="35"
-                         loading="lazy"
-                         alt="">
-
-                    Instagram
-
-                </a>
-
-            </div>
-
-            <div class="i">
-
-                <a href="https://www.tiktok.com/@batidosmd?is_from_webapp=1&sender_device=pc"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    <img src="../IMAGENES/RedesSociales/tik-tok.png"
-                         width="35"
-                         height="35"
-                         loading="lazy"
-                         alt="">
-
-                    TikTok
-
-                </a>
-
-            </div>
-
+        <!-- Marca -->
+        <div class="footer__col footer__marca">
+            <h2 class="footer__titulo">Batidos Antioqueños MD</h2>
+            <p>
+                Batidos, jugos, waffles y copas de helado en
+                Santa Fe de Antioquia. Un negocio de familia desde 2024.
+            </p>
         </div>
 
-    </footer>
+        <!-- Navegación -->
+        <nav class="footer__col" aria-label="Enlaces del sitio">
+            <h2 class="footer__titulo">Explora</h2>
+            <ul class="footer__lista">
+                <li><a href="/">Inicio</a></li>
+                <li><a href="/HTML/A-Nosotros.html">Nosotros</a></li>
+                <li><a href="/HTML/A-Ubicacion.html">Ubicación</a></li>
+                <li><a href="/HTML/blog-batidos-para-el-calor.html">Blog</a></li>
+            </ul>
+        </nav>
+
+        <!-- Contacto -->
+        <div class="footer__col">
+            <h2 class="footer__titulo">Contacto</h2>
+            <ul class="footer__lista">
+                <li><a href="tel:+573194845289">+57 319 484 5289</a></li>
+                <li><a href="mailto:batidosantioquenosmd@gmail.com">batidosantioquenosmd@gmail.com</a></li>
+                <li>Cl. 11 #18-173, Santa Fe de Antioquia</li>
+                <li>Todos los días, 2:00 p. m. a 10:00 p. m.</li>
+            </ul>
+        </div>
+
+        <!-- Redes -->
+        <div class="footer__col">
+            <h2 class="footer__titulo">Síguenos</h2>
+            <ul class="footer__redes">
+                <li>
+                    <a href="https://wa.me/573194845289" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <img src="/IMAGENES/RedesSociales/icons8-whatsapp-50.png" width="28" height="28" loading="lazy" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/profile.php?id=61558666632452" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <img src="/IMAGENES/RedesSociales/facebook.png" width="28" height="28" loading="lazy" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/batidos_md/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <img src="/IMAGENES/RedesSociales/instagram.png" width="28" height="28" loading="lazy" alt="">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.tiktok.com/@batidosmd" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                        <img src="/IMAGENES/RedesSociales/tik-tok.png" width="28" height="28" loading="lazy" alt="">
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer__legal">
+        <p>&copy; 2026 BATIDOS ANTIOQUEÑOS MD. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
 
     <!-- JAVASCRIPT -->
     <script src="../JS/carrusel.js" defer></script>
