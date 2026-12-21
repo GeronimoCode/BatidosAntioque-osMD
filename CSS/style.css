@@ -1198,11 +1198,12 @@ figure {
   justify-content: center;
   gap: 24px;
   width: 100%;
-  padding: 36px 16px;
-  margin: 24px 0;
-  background: #fde4f1;
+  padding: 52px 16px 36px; /* absorbe el espacio que antes era margin-top */
+  margin: 0 0 24px;
+  background: #fee5f0; /* o #fde4f1 si quieres que siga un pelín más oscuro */
   text-align: center;
 }
+
 
 .stat {
   flex: 1 1 180px;
@@ -1485,5 +1486,6 @@ figure {
     transform: none;
   }
 }
+
 
 

@@ -84,11 +84,15 @@ var prefiereMenosMovimiento = window.matchMedia(
     if (prefiereMenosMovimiento) return;
 
     /* Lista de lo que se anima. Lo que no exista en la página se ignora. */
-    var elementos = document.querySelectorAll([
+   var elementos = document.querySelectorAll([
 
         /* Inicio */
         ".titulo",
         ".carta-local",
+        ".carta-texto__titulo",
+        ".carta-cat",
+        ".intro-seo h2",
+        ".intro-seo p",
         "#gallery",
         ".menu h2",
         ".card-container > a",
