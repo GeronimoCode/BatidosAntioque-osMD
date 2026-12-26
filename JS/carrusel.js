@@ -418,3 +418,73 @@ var prefiereMenosMovimiento = window.matchMedia(
     });
 
 })();
+
+
+
+
+(function () {
+        var caja = document.querySelector('.resenas-container');
+        if (!caja || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var originales = Array.prototype.slice.call(caja.children);
+        originales.forEach(function (tarjeta) {
+            var copia = tarjeta.cloneNode(true);
+            copia.setAttribute('aria-hidden', 'true');
+            caja.appendChild(copia);
+        });
+        var pausa = false, posicion = 0, antes = null;
+        ['mouseenter', 'touchstart', 'focusin'].forEach(function (e) {
+            caja.addEventListener(e, function () { pausa = true; }, { passive: true });
+        });
+        ['mouseleave', 'touchend', 'touchcancel', 'focusout'].forEach(function (e) {
+            caja.addEventListener(e, function () { pausa = false; posicion = caja.scrollTop; });
+        });
+        function mover(ahora) {
+            var paso = antes === null ? 0 : Math.min(ahora - antes, 100);
+            antes = ahora;
+            if (!pausa) {
+                var vuelta = caja.children[originales.length].offsetTop - caja.children[0].offsetTop;
+                posicion = (posicion + paso * 0.03) % vuelta; // 0.03 = velocidad
+                caja.scrollTop = posicion;
+            }
+            requestAnimationFrame(mover);
+        }
+        requestAnimationFrame(mover);
+    })();
+
+     (function () {
+        var caja = document.querySelector('.resenas-container');
+        if (!caja || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        var originales = Array.prototype.slice.call(caja.children);
+        // Copias para que el recorrido no tenga final
+        for (var i = 0; i < 2; i++) {
+            originales.forEach(function (tarjeta) {
+                var copia = tarjeta.cloneNode(true);
+                copia.setAttribute('aria-hidden', 'true');
+                caja.appendChild(copia);
+            });
+        }
+
+        var velocidad = 25; // píxeles por segundo: sube el número para ir más rápido
+        var pausa = false, posicion = 0, antes = null;
+
+        ['mouseenter', 'touchstart', 'focus'].forEach(function (e) {
+            caja.addEventListener(e, function () { pausa = true; }, { passive: true });
+        });
+        ['mouseleave', 'touchend', 'touchcancel', 'blur'].forEach(function (e) {
+            caja.addEventListener(e, function () { pausa = false; posicion = caja.scrollTop; });
+        });
+
+        function mover(ahora) {
+            var paso = antes === null ? 0 : Math.min(ahora - antes, 100) / 1000;
+            antes = ahora;
+            if (!pausa) {
+                var vuelta = caja.children[originales.length].offsetTop - caja.children[0].offsetTop;
+                posicion += velocidad * paso;
+                if (posicion >= vuelta) posicion -= vuelta;
+                caja.scrollTop = posicion;
+            }
+            requestAnimationFrame(mover);
+        }
+        requestAnimationFrame(mover);
+    })();

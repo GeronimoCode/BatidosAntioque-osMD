@@ -16,7 +16,7 @@
     <link rel="canonical" href="https://batidos-md.vercel.app/">
 
     <!-- FAVICON (PNG cuadrado; idealmente crea uno de 48x48 o 192x192) -->
-    <link rel="icon" type="image/png" href="./IMAGENES/Logos/0Logo principal.jpg">
+    <link rel="icon" type="image/jpeg" href="./IMAGENES/Logos/0Logo principal.jpg">
 
     <!-- IMAGEN PRINCIPAL DEL HERO (se pide lo antes posible) -->
     <link rel="preload" as="image"
@@ -55,60 +55,552 @@
     <meta name="twitter:image" content="https://batidos-md.vercel.app/IMAGENES/Helado/Waffle.jpg">
     <meta name="twitter:image:alt" content="Waffle con frutas de Batidos Antioqueños MD">
 
-    <!-- DATOS ESTRUCTURADOS: NEGOCIO LOCAL
-         PENDIENTE (cuando los tengas, agrégalos antes de "address"):
-         "hasMap": "https://...enlace de tu ficha en Google Maps...",
-         "geo": {"@type":"GeoCoordinates","latitude":0,"longitude":0}
-         (clic derecho sobre tu local en Google Maps para copiar las coordenadas) -->
+    <!-- DATOS ESTRUCTURADOS: NEGOCIO LOCAL Y CARTA -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "IceCreamShop",
+  "@id": "https://batidos-md.vercel.app/#business",
+  "name": "Batidos Antioqueños MD",
+  "url": "https://batidos-md.vercel.app/",
+  "logo": "https://batidos-md.vercel.app/IMAGENES/Logos/0Logo%20(sin%20fondo).png",
+  "image": [
+    "https://batidos-md.vercel.app/IMAGENES/Helado/Waffle.jpg"
+  ],
+  "description": "Batidos Antioqueños MD ofrece batidos, jugos naturales, waffles, sodas, micheladas y copas de helado en Santa Fe de Antioquia, con servicio a domicilio.",
+  "telephone": "+573194845289",
+  "email": "batidosantioquenosmd@gmail.com",
+  "priceRange": "$6.000 - $22.000 COP",
+  "servesCuisine": [
+    "Malteadas",
+    "Batidos",
+    "Jugos naturales",
+    "Helados",
+    "Waffles"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Cl. 11 #18-173",
+    "addressLocality": "Santa Fe de Antioquia",
+    "addressRegion": "Antioquia",
+    "addressCountry": "CO"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Santa Fe de Antioquia"
+  },
+  "openingHoursSpecification": [
     {
-      "@context": "https://schema.org",
-      "@type": "FoodEstablishment",
-      "@id": "https://batidos-md.vercel.app/#business",
-      "name": "Batidos Antioqueños MD",
-      "url": "https://batidos-md.vercel.app/",
-      "logo": "https://batidos-md.vercel.app/IMAGENES/Logos/0Logo%20(sin%20fondo).png",
-      "image": ["https://batidos-md.vercel.app/IMAGENES/Helado/Waffle.jpg"],
-      "description": "Batidos Antioqueños MD ofrece batidos, jugos naturales, waffles, sodas, micheladas y copas de helado en Santa Fe de Antioquia, con servicio a domicilio.",
-      "telephone": "+573194845289",
-      "email": "batidosantioquenosmd@gmail.com",
-      "priceRange": "$",
-      "servesCuisine": ["Batidos", "Jugos naturales", "Helados", "Waffles"],
-      "menu": "https://batidos-md.vercel.app/#carta",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Cl. 11 #18-173",
-        "addressLocality": "Santa Fe de Antioquia",
-        "addressRegion": "Antioquia",
-        "addressCountry": "CO"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "Santa Fe de Antioquia"
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "14:00",
-          "closes": "22:00"
-        }
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
       ],
-      "sameAs": [
-        "https://www.instagram.com/batidos_md/",
-        "https://www.tiktok.com/@batidosmd",
-        "https://www.facebook.com/profile.php?id=61558666632452"
-      ]
+      "opens": "14:00",
+      "closes": "22:00"
     }
-    </script>
+  ],
+  "sameAs": [
+    "https://www.instagram.com/batidos_md/",
+    "https://www.tiktok.com/@batidosmd",
+    "https://www.facebook.com/profile.php?id=61558666632452"
+  ],
+  "alternateName": "Batidos Antioqueños",
+  "hasMenu": {
+    "@type": "Menu",
+    "url": "https://batidos-md.vercel.app/#carta",
+    "hasMenuSection": [
+      {
+        "@type": "MenuSection",
+        "name": "Batidos",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Batido, a elección",
+            "description": "Sabores: Apio, Espinaca, Menta, Kiwi, Jengibre, Perejil, Limón, Zanahoria, Pepino, Albahaca, Naranja, Mora, Remolacha, Tamarindo, Leche de almendras, Papaya, Banano, Maracuyá, Guanábana, Lulo, Mandarina, Piña, Uchuva, Lichee, Mango, Fresa, Uva, Manzana, Pera, Yogurt, Carambolo, Coco, Avena, Linaza, Chía, Canela, Algarroba, Helado, Maní, Almendra, Uvas pasas, Nueces, Ciruela, Cúrcuma, Sábila",
+            "offers": {
+              "@type": "Offer",
+              "price": "10000",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Jugos y granizados",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "En agua",
+            "offers": {
+              "@type": "Offer",
+              "price": "7000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "En leche",
+            "offers": {
+              "@type": "Offer",
+              "price": "9000",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Limonadas",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Limonada natural",
+            "offers": {
+              "@type": "Offer",
+              "price": "7000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Limonada de sabores",
+            "offers": {
+              "@type": "Offer",
+              "price": "10000",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Malteadas",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Malteada, a elección",
+            "description": "Sabores: Café, Milo, Vainilla, Mora, Lulo, Uva, Arequipe, Nutella, Fresa, Chocolate, Oreo, Melocotón, Brownie, Maracuyá",
+            "offers": {
+              "@type": "Offer",
+              "price": "11000",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Sodas",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Soda sencilla",
+            "offers": {
+              "@type": "Offer",
+              "price": "6000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Soda mediana",
+            "offers": {
+              "@type": "Offer",
+              "price": "8000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Soda tropical",
+            "description": "Kiwi, lychee, fresa, piña, uva, mango, manzana, lulo.",
+            "offers": {
+              "@type": "Offer",
+              "price": "12000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Frutos rojos",
+            "description": "Fresa, cereza, mora, uva, manzana.",
+            "offers": {
+              "@type": "Offer",
+              "price": "12000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Frutos verdes",
+            "description": "Mango, kiwi, lulo, menta, limón, manzana, tajín.",
+            "offers": {
+              "@type": "Offer",
+              "price": "12000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Frutos amarillos",
+            "description": "Maracuyá, mango, uchuva, piña, limón, carambolo, tajín.",
+            "offers": {
+              "@type": "Offer",
+              "price": "12000",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Café",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Café con cocoa",
+            "description": "Helado, chantilly, leche en polvo, cocoa, salsa de chocolate.",
+            "offers": {
+              "@type": "Offer",
+              "price": "12000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Café éxtasis",
+            "description": "Chantilly, crema de la casa, leche en polvo, canela, extracto de vainilla.",
+            "offers": {
+              "@type": "Offer",
+              "price": "9000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Café especial",
+            "description": "Helado, crema de la casa, chantilly, canela, crema de ron.",
+            "offers": {
+              "@type": "Offer",
+              "price": "14000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Café frappé",
+            "description": "Helado, oreo, extracto de vainilla, crema de la casa, crema de café.",
+            "offers": {
+              "@type": "Offer",
+              "price": "15000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Café de la casa",
+            "description": "Helado, leche en polvo, extracto de caramelo, crema de la casa, esencia de vainilla, Baileys.",
+            "offers": {
+              "@type": "Offer",
+              "price": "16000",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Copas de helado",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Copa MD",
+            "description": "Helado, brownie, chantilly, fresa, quipito, banano.",
+            "offers": {
+              "@type": "Offer",
+              "price": "14500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Copa gelatinosa",
+            "description": "Dos helados, gelatina, fresa, chantilly, galleta.",
+            "offers": {
+              "@type": "Offer",
+              "price": "14000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Melodía de arequipe",
+            "description": "Helado, durazno, fresa, banano, chantilly, barquillos, arequipe.",
+            "offers": {
+              "@type": "Offer",
+              "price": "14500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Copa La Glorieta",
+            "description": "Dos helados, queso, chantilly, cobertura de chocolate, barquillos.",
+            "offers": {
+              "@type": "Offer",
+              "price": "16000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Copa Fantasía",
+            "description": "Dos helados, trozos de ponqué, Baileys, barquillos, chantilly, lluvia de chocolate.",
+            "offers": {
+              "@type": "Offer",
+              "price": "16000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Banana split",
+            "description": "Tres helados, banano, fresa, chantilly, galleta, cereza.",
+            "offers": {
+              "@type": "Offer",
+              "price": "13500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Copa Primavera",
+            "description": "Dos helados, durazno, kiwi, fresa, queso, chantilly, barquillos.",
+            "offers": {
+              "@type": "Offer",
+              "price": "15000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Copa Durazno",
+            "description": "Dos helados, durazno, queso, chantilly, cereza, barquillos.",
+            "offers": {
+              "@type": "Offer",
+              "price": "15500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Copa Tentación",
+            "description": "Dos helados, brevas, queso, arequipe, chantilly, barquillos.",
+            "offers": {
+              "@type": "Offer",
+              "price": "15500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Brownie con helado",
+            "description": "Helado, brownie, chantilly, chips de chocolate.",
+            "offers": {
+              "@type": "Offer",
+              "price": "11500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Concha especial",
+            "description": "Dos helados, chocokrispis, zucaritas, chantilly, queso, cereza.",
+            "offers": {
+              "@type": "Offer",
+              "price": "14000",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Waffles, obleas y antojos",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Waffle especial",
+            "description": "Helado, durazno, fresa, banano, nutella o arequipe, queso, chantilly, salsas.",
+            "offers": {
+              "@type": "Offer",
+              "price": "18500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Waffle saludable",
+            "description": "Durazno, banano, fresa, uva, kiwi.",
+            "offers": {
+              "@type": "Offer",
+              "price": "14500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Oblea sencilla",
+            "description": "Banano, fresa, queso, chantilly, salsas.",
+            "offers": {
+              "@type": "Offer",
+              "price": "10000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Oblea especial",
+            "description": "Helado, kiwi, fresa, banano, queso, chantilly, chips de chocolate, salsas.",
+            "offers": {
+              "@type": "Offer",
+              "price": "13000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Mini donas",
+            "description": "Chips de chocolate, maní, chispitas de colores, oreo, coco, galleta sultana, salsas.",
+            "offers": {
+              "@type": "Offer",
+              "price": "9000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Cucurucho especial",
+            "description": "Crema de la casa, queso, fresa, chantilly, m&m.",
+            "offers": {
+              "@type": "Offer",
+              "price": "8000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Carta infantil",
+            "description": "Murciélago, pulpo, araña, gusano, payaso.",
+            "offers": {
+              "@type": "Offer",
+              "price": "8000",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Frutas y salpicón",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Frutas con crema",
+            "description": "Elige dos frutas, crema, nutella, helado y tu topping favorito: galleta sultana, cereales u oreo.",
+            "offers": {
+              "@type": "Offer",
+              "price": "16500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Ensalada de fruta mediana",
+            "description": "Papaya, piña, mango, manzana, fresa, pera, banano, uva, helado, queso, crema de la casa, chantilly.",
+            "offers": {
+              "@type": "Offer",
+              "price": "17000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Ensalada de fruta especial",
+            "description": "Papaya, piña, mango, manzana, fresa, pera, banano, uva, kiwi, tres helados, queso, crema de la casa, chantilly.",
+            "offers": {
+              "@type": "Offer",
+              "price": "22000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Salpicón especial",
+            "description": "Helado, queso, chantilly, galleta, salsas.",
+            "offers": {
+              "@type": "Offer",
+              "price": "13500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Salpicón sencillo",
+            "description": "Chantilly, galleta, salsas.",
+            "offers": {
+              "@type": "Offer",
+              "price": "10000",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Queso",
+            "offers": {
+              "@type": "Offer",
+              "price": "4500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Helado",
+            "offers": {
+              "@type": "Offer",
+              "price": "3500",
+              "priceCurrency": "COP"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Chantilly",
+            "offers": {
+              "@type": "Offer",
+              "price": "4500",
+              "priceCurrency": "COP"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.5622153,
+    "longitude": -75.8338348
+  },
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJyZvGZ8S3RY4RN3zapI-bukE",
+  "currenciesAccepted": "COP"
+}
+</script>
 
     <!-- GOOGLE ANALYTICS -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YW3SMYES3V"></script>
@@ -245,12 +737,13 @@
             </div>
         </section>
 
-        <br><br>
+        <br>
 
         <!-- CARTA -->
         <h2 class="titulo" id="carta">
             🍓 Nuestra carta: batidos, jugos, waffles y mucho más
         </h2>
+
 
         <section class="carta-local">
 
@@ -279,18 +772,18 @@
                  Si cambias un precio, cámbialo también en las imágenes de la carta. -->
             <div class="carta-texto">
 
-                <h3 class="carta-texto__titulo">Carta completa en texto</h3><br>
+                <h3 class="carta-texto__titulo">Carta y precios de Batidos Antioqueños MD</h3><br>
 
                 <div class="carta-texto__grid">
-                    <details class="carta-cat"><summary>🥤 Batidos</summary><div class="carta-cat__cuerpo"><p class="carta-nota">Combina los ingredientes que prefieras.</p><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Batido, a elección</span> <span class="precio">$10.000</span></h4><ul class="sabores"><li>Apio</li><li>Espinaca</li><li>Menta</li><li>Kiwi</li><li>Jengibre</li><li>Perejil</li><li>Limón</li><li>Zanahoria</li><li>Pepino</li><li>Albahaca</li><li>Naranja</li><li>Mora</li><li>Remolacha</li><li>Tamarindo</li><li>Leche de almendras</li><li>Papaya</li><li>Banano</li><li>Maracuyá</li><li>Guanábana</li><li>Lulo</li><li>Mandarina</li><li>Piña</li><li>Uchuva</li><li>Lichee</li><li>Mango</li><li>Fresa</li><li>Uva</li><li>Manzana</li><li>Pera</li><li>Yogurt</li><li>Carambolo</li><li>Coco</li><li>Avena</li><li>Linaza</li><li>Chía</li><li>Canela</li><li>Algarroba</li><li>Helado</li><li>Maní</li><li>Almendra</li><li>Uvas pasas</li><li>Nueces</li><li>Ciruela</li><li>Cúrcuma</li><li>Sábila</li></ul></div></div></details>
-                    <details class="carta-cat"><summary>🍊 Jugos y granizados</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>En agua</strong></div><span class="precio">$7.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>En leche</strong></div><span class="precio">$9.000</span></li></ul><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Sabores</span></h4><ul class="sabores"><li>Carambolo</li><li>Tamarindo</li><li>Melón</li><li>Tomate de árbol</li><li>Mandarina</li><li>Maracuyá</li><li>Fresa</li><li>Uva</li><li>Guayaba</li><li>Mango</li><li>Milo</li><li>Banano</li><li>Piña</li><li>Papaya</li><li>Borojó</li><li>Naranja</li><li>Sandía</li><li>Mora</li><li>Guanábana</li><li>Lulo</li><li>Avena</li></ul></div></div></details>
-                    <details class="carta-cat"><summary>🍋 Limonadas</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Limonada natural</strong></div><span class="precio">$7.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Limonada de sabores</strong></div><span class="precio">$10.000</span></li></ul><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Sabores</span></h4><ul class="sabores"><li>Tamarindo</li><li>Coco</li><li>Cereza</li><li>Mango</li><li>Café</li><li>Hierbabuena</li><li>Aguacate</li><li>Maracuyá</li><li>Lulo</li><li>Maracumango</li></ul></div></div></details>
-                    <details class="carta-cat"><summary>🍦 Malteadas</summary><div class="carta-cat__cuerpo"><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Malteada, a elección</span> <span class="precio">$11.000</span></h4><ul class="sabores"><li>Café</li><li>Milo</li><li>Vainilla</li><li>Mora</li><li>Lulo</li><li>Uva</li><li>Arequipe</li><li>Nutella</li><li>Fresa</li><li>Chocolate</li><li>Oreo</li><li>Melocotón</li><li>Brownie</li><li>Maracuyá</li></ul></div></div></details>
-                    <details class="carta-cat"><summary>🍒 Sodas</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Soda sencilla</strong></div><span class="precio">$6.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Soda mediana</strong></div><span class="precio">$8.000</span></li></ul><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Sabores</span></h4><ul class="sabores"><li>Tamarindo</li><li>Mango</li><li>Maracuyá</li><li>Kiwi</li><li>Uva</li><li>Lulo</li><li>Cereza</li><li>Mora</li><li>Uchuva</li><li>Piña</li><li>Lychee</li><li>Sandía</li></ul></div><h4 class="carta-grupo__titulo carta-grupo__titulo--sep"><span>Sodas especiales</span> <span class="precio">$12.000</span></h4><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Soda tropical</strong><small>Kiwi, lychee, fresa, piña, uva, mango, manzana, lulo.</small></div></li><li class="carta-item"><div class="carta-item__info"><strong>Frutos rojos</strong><small>Fresa, cereza, mora, uva, manzana.</small></div></li><li class="carta-item"><div class="carta-item__info"><strong>Frutos verdes</strong><small>Mango, kiwi, lulo, menta, limón, manzana, tajín.</small></div></li><li class="carta-item"><div class="carta-item__info"><strong>Frutos amarillos</strong><small>Maracuyá, mango, uchuva, piña, limón, carambolo, tajín.</small></div></li></ul></div></details>
-                    <details class="carta-cat"><summary>☕ Café</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Café con cocoa</strong><small>Helado, chantilly, leche en polvo, cocoa, salsa de chocolate.</small></div><span class="precio">$12.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Café éxtasis</strong><small>Chantilly, crema de la casa, leche en polvo, canela, extracto de vainilla.</small></div><span class="precio">$9.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Café especial</strong><small>Helado, crema de la casa, chantilly, canela, crema de ron.</small></div><span class="precio">$14.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Café frappé</strong><small>Helado, oreo, extracto de vainilla, crema de la casa, crema de café.</small></div><span class="precio">$15.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Café de la casa</strong><small>Helado, leche en polvo, extracto de caramelo, crema de la casa, esencia de vainilla, Baileys.</small></div><span class="precio">$16.000</span></li></ul></div></details>
-                    <details class="carta-cat"><summary>🍨 Copas de helado</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Copa MD</strong><small>Helado, brownie, chantilly, fresa, quipito, banano.</small></div><span class="precio">$14.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa gelatinosa</strong><small>Dos helados, gelatina, fresa, chantilly, galleta.</small></div><span class="precio">$14.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Melodía de arequipe</strong><small>Helado, durazno, fresa, banano, chantilly, barquillos, arequipe.</small></div><span class="precio">$14.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa La Glorieta</strong><small>Dos helados, queso, chantilly, cobertura de chocolate, barquillos.</small></div><span class="precio">$16.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa Fantasía</strong><small>Dos helados, trozos de ponqué, Baileys, barquillos, chantilly, lluvia de chocolate.</small></div><span class="precio">$16.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Banana split</strong><small>Tres helados, banano, fresa, chantilly, galleta, cereza.</small></div><span class="precio">$13.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa Primavera</strong><small>Dos helados, durazno, kiwi, fresa, queso, chantilly, barquillos.</small></div><span class="precio">$15.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa Durazno</strong><small>Dos helados, durazno, queso, chantilly, cereza, barquillos.</small></div><span class="precio">$15.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa Tentación</strong><small>Dos helados, brevas, queso, arequipe, chantilly, barquillos.</small></div><span class="precio">$15.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Brownie con helado</strong><small>Helado, brownie, chantilly, chips de chocolate.</small></div><span class="precio">$11.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Concha especial</strong><small>Dos helados, chocokrispis, zucaritas, chantilly, queso, cereza.</small></div><span class="precio">$14.000</span></li></ul></div></details>
-                    <details class="carta-cat"><summary>🧇 Waffles, obleas y antojos</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Waffle especial</strong><small>Helado, durazno, fresa, banano, nutella o arequipe, queso, chantilly, salsas.</small></div><span class="precio">$18.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Waffle saludable</strong><small>Durazno, banano, fresa, uva, kiwi.</small></div><span class="precio">$14.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Oblea sencilla</strong><small>Banano, fresa, queso, chantilly, salsas.</small></div><span class="precio">$10.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Oblea especial</strong><small>Helado, kiwi, fresa, banano, queso, chantilly, chips de chocolate, salsas.</small></div><span class="precio">$13.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Mini donas</strong><small>Chips de chocolate, maní, chispitas de colores, oreo, coco, galleta sultana, salsas.</small></div><span class="precio">$9.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Cucurucho especial</strong><small>Crema de la casa, queso, fresa, chantilly, m&amp;m.</small></div><span class="precio">$8.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Carta infantil</strong><small>Murciélago, pulpo, araña, gusano, payaso.</small></div><span class="precio">$8.000</span></li></ul></div></details>
-                    <details class="carta-cat"><summary>🍓 Frutas y salpicón</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Frutas con crema</strong><small>Elige dos frutas, crema, nutella, helado y tu topping favorito: galleta sultana, cereales u oreo.</small></div><span class="precio">$16.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Ensalada de fruta mediana</strong><small>Papaya, piña, mango, manzana, fresa, pera, banano, uva, helado, queso, crema de la casa, chantilly.</small></div><span class="precio">$17.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Ensalada de fruta especial</strong><small>Papaya, piña, mango, manzana, fresa, pera, banano, uva, kiwi, tres helados, queso, crema de la casa, chantilly.</small></div><span class="precio">$22.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Salpicón especial</strong><small>Helado, queso, chantilly, galleta, salsas.</small></div><span class="precio">$13.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Salpicón sencillo</strong><small>Chantilly, galleta, salsas.</small></div><span class="precio">$10.000</span></li></ul><h4 class="carta-grupo__titulo carta-grupo__titulo--sep"><span>Adiciones</span></h4><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Queso</strong></div><span class="precio">$4.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Helado</strong></div><span class="precio">$3.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Chantilly</strong></div><span class="precio">$4.500</span></li></ul></div></details>
+                    <details class="carta-cat"><summary>🥤 Batidos · $10.000</summary><div class="carta-cat__cuerpo"><p class="carta-nota">Combina los ingredientes que prefieras.</p><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Batido, a elección</span> <span class="precio">$10.000</span></h4><ul class="sabores"><li>Apio</li><li>Espinaca</li><li>Menta</li><li>Kiwi</li><li>Jengibre</li><li>Perejil</li><li>Limón</li><li>Zanahoria</li><li>Pepino</li><li>Albahaca</li><li>Naranja</li><li>Mora</li><li>Remolacha</li><li>Tamarindo</li><li>Leche de almendras</li><li>Papaya</li><li>Banano</li><li>Maracuyá</li><li>Guanábana</li><li>Lulo</li><li>Mandarina</li><li>Piña</li><li>Uchuva</li><li>Lichee</li><li>Mango</li><li>Fresa</li><li>Uva</li><li>Manzana</li><li>Pera</li><li>Yogurt</li><li>Carambolo</li><li>Coco</li><li>Avena</li><li>Linaza</li><li>Chía</li><li>Canela</li><li>Algarroba</li><li>Helado</li><li>Maní</li><li>Almendra</li><li>Uvas pasas</li><li>Nueces</li><li>Ciruela</li><li>Cúrcuma</li><li>Sábila</li></ul></div></div></details>
+                    <details class="carta-cat"><summary>🍊 Jugos y granizados · desde $7.000</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>En agua</strong></div><span class="precio">$7.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>En leche</strong></div><span class="precio">$9.000</span></li></ul><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Sabores</span></h4><ul class="sabores"><li>Carambolo</li><li>Tamarindo</li><li>Melón</li><li>Tomate de árbol</li><li>Mandarina</li><li>Maracuyá</li><li>Fresa</li><li>Uva</li><li>Guayaba</li><li>Mango</li><li>Milo</li><li>Banano</li><li>Piña</li><li>Papaya</li><li>Borojó</li><li>Naranja</li><li>Sandía</li><li>Mora</li><li>Guanábana</li><li>Lulo</li><li>Avena</li></ul></div></div></details>
+                    <details class="carta-cat"><summary>🍋 Limonadas · desde $7.000</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Limonada natural</strong></div><span class="precio">$7.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Limonada de sabores</strong></div><span class="precio">$10.000</span></li></ul><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Sabores</span></h4><ul class="sabores"><li>Tamarindo</li><li>Coco</li><li>Cereza</li><li>Mango</li><li>Café</li><li>Hierbabuena</li><li>Aguacate</li><li>Maracuyá</li><li>Lulo</li><li>Maracumango</li></ul></div></div></details>
+                    <details class="carta-cat"><summary>🍦 Malteadas · $11.000</summary><div class="carta-cat__cuerpo"><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Malteada, a elección</span> <span class="precio">$11.000</span></h4><ul class="sabores"><li>Café</li><li>Milo</li><li>Vainilla</li><li>Mora</li><li>Lulo</li><li>Uva</li><li>Arequipe</li><li>Nutella</li><li>Fresa</li><li>Chocolate</li><li>Oreo</li><li>Melocotón</li><li>Brownie</li><li>Maracuyá</li></ul></div></div></details>
+                    <details class="carta-cat"><summary>🍒 Sodas · desde $6.000</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Soda sencilla</strong></div><span class="precio">$6.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Soda mediana</strong></div><span class="precio">$8.000</span></li></ul><div class="carta-grupo"><h4 class="carta-grupo__titulo"><span>Sabores</span></h4><ul class="sabores"><li>Tamarindo</li><li>Mango</li><li>Maracuyá</li><li>Kiwi</li><li>Uva</li><li>Lulo</li><li>Cereza</li><li>Mora</li><li>Uchuva</li><li>Piña</li><li>Lychee</li><li>Sandía</li></ul></div><h4 class="carta-grupo__titulo carta-grupo__titulo--sep"><span>Sodas especiales</span> <span class="precio">$12.000</span></h4><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Soda tropical</strong><small>Kiwi, lychee, fresa, piña, uva, mango, manzana, lulo.</small></div></li><li class="carta-item"><div class="carta-item__info"><strong>Frutos rojos</strong><small>Fresa, cereza, mora, uva, manzana.</small></div></li><li class="carta-item"><div class="carta-item__info"><strong>Frutos verdes</strong><small>Mango, kiwi, lulo, menta, limón, manzana, tajín.</small></div></li><li class="carta-item"><div class="carta-item__info"><strong>Frutos amarillos</strong><small>Maracuyá, mango, uchuva, piña, limón, carambolo, tajín.</small></div></li></ul></div></details>
+                    <details class="carta-cat"><summary>☕ Café · desde $9.000</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Café con cocoa</strong><small>Helado, chantilly, leche en polvo, cocoa, salsa de chocolate.</small></div><span class="precio">$12.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Café éxtasis</strong><small>Chantilly, crema de la casa, leche en polvo, canela, extracto de vainilla.</small></div><span class="precio">$9.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Café especial</strong><small>Helado, crema de la casa, chantilly, canela, crema de ron.</small></div><span class="precio">$14.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Café frappé</strong><small>Helado, oreo, extracto de vainilla, crema de la casa, crema de café.</small></div><span class="precio">$15.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Café de la casa</strong><small>Helado, leche en polvo, extracto de caramelo, crema de la casa, esencia de vainilla, Baileys.</small></div><span class="precio">$16.000</span></li></ul></div></details>
+                    <details class="carta-cat"><summary>🍨 Copas de helado · desde $11.500</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Copa MD</strong><small>Helado, brownie, chantilly, fresa, quipito, banano.</small></div><span class="precio">$14.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa gelatinosa</strong><small>Dos helados, gelatina, fresa, chantilly, galleta.</small></div><span class="precio">$14.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Melodía de arequipe</strong><small>Helado, durazno, fresa, banano, chantilly, barquillos, arequipe.</small></div><span class="precio">$14.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa La Glorieta</strong><small>Dos helados, queso, chantilly, cobertura de chocolate, barquillos.</small></div><span class="precio">$16.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa Fantasía</strong><small>Dos helados, trozos de ponqué, Baileys, barquillos, chantilly, lluvia de chocolate.</small></div><span class="precio">$16.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Banana split</strong><small>Tres helados, banano, fresa, chantilly, galleta, cereza.</small></div><span class="precio">$13.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa Primavera</strong><small>Dos helados, durazno, kiwi, fresa, queso, chantilly, barquillos.</small></div><span class="precio">$15.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa Durazno</strong><small>Dos helados, durazno, queso, chantilly, cereza, barquillos.</small></div><span class="precio">$15.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Copa Tentación</strong><small>Dos helados, brevas, queso, arequipe, chantilly, barquillos.</small></div><span class="precio">$15.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Brownie con helado</strong><small>Helado, brownie, chantilly, chips de chocolate.</small></div><span class="precio">$11.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Concha especial</strong><small>Dos helados, chocokrispis, zucaritas, chantilly, queso, cereza.</small></div><span class="precio">$14.000</span></li></ul></div></details>
+                    <details class="carta-cat"><summary>🧇 Waffles, obleas y antojos · desde $8.000</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Waffle especial</strong><small>Helado, durazno, fresa, banano, nutella o arequipe, queso, chantilly, salsas.</small></div><span class="precio">$18.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Waffle saludable</strong><small>Durazno, banano, fresa, uva, kiwi.</small></div><span class="precio">$14.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Oblea sencilla</strong><small>Banano, fresa, queso, chantilly, salsas.</small></div><span class="precio">$10.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Oblea especial</strong><small>Helado, kiwi, fresa, banano, queso, chantilly, chips de chocolate, salsas.</small></div><span class="precio">$13.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Mini donas</strong><small>Chips de chocolate, maní, chispitas de colores, oreo, coco, galleta sultana, salsas.</small></div><span class="precio">$9.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Cucurucho especial</strong><small>Crema de la casa, queso, fresa, chantilly, m&amp;m.</small></div><span class="precio">$8.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Carta infantil</strong><small>Murciélago, pulpo, araña, gusano, payaso.</small></div><span class="precio">$8.000</span></li></ul></div></details>
+                    <details class="carta-cat"><summary>🍓 Frutas y salpicón · desde $10.000</summary><div class="carta-cat__cuerpo"><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Frutas con crema</strong><small>Elige dos frutas, crema, nutella, helado y tu topping favorito: galleta sultana, cereales u oreo.</small></div><span class="precio">$16.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Ensalada de fruta mediana</strong><small>Papaya, piña, mango, manzana, fresa, pera, banano, uva, helado, queso, crema de la casa, chantilly.</small></div><span class="precio">$17.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Ensalada de fruta especial</strong><small>Papaya, piña, mango, manzana, fresa, pera, banano, uva, kiwi, tres helados, queso, crema de la casa, chantilly.</small></div><span class="precio">$22.000</span></li><li class="carta-item"><div class="carta-item__info"><strong>Salpicón especial</strong><small>Helado, queso, chantilly, galleta, salsas.</small></div><span class="precio">$13.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Salpicón sencillo</strong><small>Chantilly, galleta, salsas.</small></div><span class="precio">$10.000</span></li></ul><h4 class="carta-grupo__titulo carta-grupo__titulo--sep"><span>Adiciones</span></h4><ul class="carta-lista"><li class="carta-item"><div class="carta-item__info"><strong>Queso</strong></div><span class="precio">$4.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Helado</strong></div><span class="precio">$3.500</span></li><li class="carta-item"><div class="carta-item__info"><strong>Chantilly</strong></div><span class="precio">$4.500</span></li></ul></div></details>
                 </div>
 
             </div>
@@ -590,6 +1083,7 @@
                 sodas y copas de helado con fruta natural. Conoce
                 <a href="./HTML/A-Nosotros.html">nuestra historia</a> o mira
                 <a href="./HTML/A-Ubicacion.html">cómo llegar y nuestro horario</a>.
+                
             </p>
 
         </section>
@@ -737,11 +1231,20 @@
               <!-- RESEÑAS DE GOOGLE -->
         <section class="resenas-section">
 
-            <h2 class="titulo-resenas">
-                Clientes felices lo cuentan en Google ⭐
-            </h2>
+            <div class="resenas-info">
+                <h2 class="titulo-resenas">Clientes felices lo cuentan en Google &nbsp;⭐</h2>
+                <p>Lo que cuentan en Google quienes ya probaron nuestros batidos y antojos.</p>
+                <ul class="resenas-datos">
+                    <li><strong>200+</strong> batidos servidos</li>
+                    <li><strong>100%</strong> fruta natural</li>
+                    <li><strong>5.0</strong> en Google</li>
+                </ul>
+                <div class="google-callout">
+                    <a href="https://g.page/r/CTd82qSPm7pBEBM/review" target="_blank" rel="noopener noreferrer" class="btn-google-opinion">¡Déjanos tu opinión!</a>
+                </div>
+            </div>
 
-            <div class="resenas-container">
+            <div class="resenas-container" tabindex="0" role="region" aria-label="Opiniones de clientes">
 
                 <div class="resena-card">
 
@@ -825,19 +1328,6 @@
 
             </div>
 
-            <div class="google-callout">
-
-                <a href="https://g.page/r/CTd82qSPm7pBEBM/review"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn-google-opinion">
-
-                    👉 ¡Déjanos tu opinión o lee más reseñas en Google Maps!
-
-                </a>
-
-            </div>
-
         </section>
 
 
@@ -889,7 +1379,7 @@
                 <ul class="footer__lista">
                     <li><a href="tel:+573194845289">+57 319 484 5289</a></li>
                     <li><a href="mailto:batidosantioquenosmd@gmail.com">batidosantioquenosmd@gmail.com</a></li>
-                    <li>Cl. 11 #18-173, Santa Fe de Antioquia</li>
+                    <li><a href="https://www.google.com/maps/place/?q=place_id:ChIJyZvGZ8S3RY4RN3zapI-bukE" target="_blank" rel="noopener noreferrer">Cl. 11 #18-173, Santa Fe de Antioquia</a></li>
                     <li>Todos los días, 2:00 p. m. a 10:00 p. m.</li>
                 </ul>
             </div>
